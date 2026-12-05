@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmed Tamer | Full Stack Web Developer</title>
+<link rel="icon" type="image/png" href="icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+<div id="glow"></div>
+
+<nav class="nav">
+  <a href="#home" class="logo">AT</a>
+  <div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certs">Certificates</a><a href="#contact">Contact</a></div>
+</nav>
+
+<section class="hero" id="home">
+  <canvas id="net"></canvas>
+  <div class="hero-content">
+    <div class="profile-image"><img src="2.jpeg" alt="Ahmed"></div>
+    <p class="hello-text">HELLO THERE 👋</p>
+    <h2>I'm</h2>
+    <h1>Ahmed</h1>
+    <h3 class="typing"><span id="typed"></span><i class="caret"></i></h3>
+    <p class="stack-text">React & Next.js Front End + PHP / Laravel Back End</p>
+    <p class="description">Full Stack Web Developer building responsive, scalable web applications with clean UI and powerful backend systems, backed by real experience in technical support and networking (CCNA).</p>
+    <div class="buttons">
+      <a href="#projects" class="btn-primary">View Projects</a>
+      <a href="https://drive.google.com/file/d/15Rd5qcaOKV2x-Kl9CruW-RU-r95LKlGY/view?usp=sharing" class="btn-secondary" target="_blank">Download CV</a>
+      <a href="https://drive.google.com/file/d/1cjrERzdEn7On_ANjjel5gjgNgcMJ4gAF/view?usp=drive_link" class="btn-secondary" target="_blank">Certifications</a>
+    </div>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/ahmed.tamer.591095/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/web.development_by_ap?igsh=MTA1Y3dqd3IybHVj" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/in/ahmed-tamer-808a91197/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://github.com/ahmed-phenomenal" target="_blank"><i class="fa-brands fa-github"></i></a>
+      <a href="mailto:ahmedtamer18102003@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      <a href="tel:+201554594915"><i class="fa-solid fa-phone"></i></a>
+      <a href="https://www.google.com/maps/search/?api=1&query=El+Shorouk+Cairo+Egypt" target="_blank"><i class="fa-solid fa-location-dot"></i></a>
+    </div>
+  </div>
+</section>
+
+<section class="stats reveal">
+  <div><b data-n="19" data-s="+">0</b><span>Projects built</span></div>
+  <div><b data-n="6" data-s="+">0</b><span>Technologies in production</span></div>
+  <div><b data-n="100" data-s="%">0</b><span>KPI attainment in support</span></div>
+  <div><b data-n="2" data-s="">0</b><span>Industries worked in</span></div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-image reveal">
+      <img src="3.jpeg" alt="Ahmed">
+      <div class="grad-buttons">
+        <a href="https://drive.google.com/file/d/1vc5JD-ToVPbsTkotn0FgVMGv59B3EpeD/view?usp=sharing" class="grad-btn" target="_blank"><i class="fa-solid fa-book-open"></i>Graduation Book</a>
+        <a href="https://docs.google.com/presentation/d/1ZEmViEKOMTwst8t1-P8uopdSxsyAYZqw/edit?usp=sharing&ouid=114197608467722793104&rtpof=true&sd=true" class="grad-btn" target="_blank"><i class="fa-solid fa-file-powerpoint"></i>Presentation</a>
+        <a href="https://drive.google.com/file/d/1xfinES6RFB2VNbbFPRGWSRp7nnWi3G7_/view?usp=sharing" class="grad-btn" target="_blank"><i class="fa-solid fa-image"></i>Project Banner</a>
+      </div>
+    </div>
+    <div class="about-content reveal">
+      <p class="section-title">ABOUT ME</p>
+      <p class="about-description">Full Stack Web Developer specialized in React, Next.js, PHP, Laravel and MySQL, with experience in REST API integrations, JWT authentication and database-driven platforms. I also bring a technical and operations support background (enterprise CRM and ticketing) and networking fundamentals (CCNA), so I build systems that are both clean and reliable.</p>
+      <div class="skills" id="skills"></div>
+    </div>
+  </div>
+</section>
+
+<section class="exp" id="experience">
+  <p class="section-title">EXPERIENCE & EDUCATION</p>
+  <h2>My Journey</h2>
+  <div class="timeline" id="timeline"></div>
+</section>
+
+<section class="projects" id="projects">
+  <p class="section-title">MY PROJECTS</p>
+  <h2>Featured Works</h2>
+  <div class="filters" id="filters"></div>
+  <div class="projects-grid" id="grid"></div>
+  <div class="center"><button class="btn-primary" onclick="downloadPortfolio()"><i class="fa-solid fa-file-arrow-down"></i> Export Portfolio PDF</button></div>
+</section>
+
+<section class="exp" id="certs">
+  <p class="section-title">CERTIFICATIONS & COURSES</p>
+  <h2>Always Learning</h2>
+  <div class="certs" id="certList"></div>
+</section>
+
+<footer class="footer" id="contact">
+  <div class="footer-content">
+    <p><i class="fa-solid fa-envelope"></i>ahmedtamer18102003@gmail.com</p>
+    <p><i class="fa-solid fa-phone"></i>+20 155 459 4915</p>
+    <p><i class="fa-solid fa-location-dot"></i>El Shorouk, Cairo, Egypt</p>
+  </div>
+  <p class="copyright">Copy Right 2026 © By Ahmed All Rights Reserved</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
